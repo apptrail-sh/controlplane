@@ -6,7 +6,7 @@ services:
       - '4317'
       - '4318'
   postgres:
-    image: 'postgres:18'
+    image: 'postgres:19'
     environment:
       - 'POSTGRES_DB=apptrail'
       - 'POSTGRES_PASSWORD=apptrail'
